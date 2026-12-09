@@ -15,7 +15,7 @@ export const trainer = {
   instagram: "https://www.instagram.com/omar_coaching?fqnt=MTh3OWwxOWVoOW9heA==",
   stats: [
     { value: "4+", label: "سنين خبرة" },
-    { value: "120+", label: "عميل حقق نتيجته" },
+    { value: "80+", label: "عميل حقق نتيجته" },
     { value: "12", label: "أسبوع برنامج التحويل" },
   ],
   about: {
@@ -74,7 +74,7 @@ export const plans = [
 export const transformations = [
   { id: 1, name: "محمد", result: "-14 كجم في 12 أسبوع" },
   { id: 2, name: "سارة", result: "-9 كجم وشد كامل" },
-  { id: 3, name: "يوسف", result: "+6 كجم عضل" },
+  { id: 3, name: "يوسف", result: "12 كجم في 8 اسابيع" },
 ];
 
 // آراء العملاء: صور سكرين شوت للرسائل.
@@ -93,7 +93,7 @@ export const testimonials = [
 // 1) اعمل حساب مجاني على formspree.io واعمل Form جديد بإيميلك
 // 2) انسخ الرابط (مثال: https://formspree.io/f/abcdwxyz) وحطه هنا
 export const assessment = {
-  formEndpoint: "https://formspree.io/f/myejzozv", // ← حط رابط Formspree هنا
+  formEndpoint: "https://formspree.io/f/meakoyzk", // ← حط رابط Formspree هنا
 };
 
 export const faqs = [
@@ -111,7 +111,7 @@ export const faqs = [
   },
   {
     q: "امتى هشوف النتيجة؟",
-    a: "أغلب العملاء بيلاحظوا فرق في أول 3 إلى 4 أسابيع مع الالتزام بالخطة.",
+    a: "أغلب العملاء بيلاحظوا فرق في أول 8 إلى 12 أسابيع مع الالتزام بالخطة.",
   },
   {
     q: "الدفع بيتم ازاي؟",
