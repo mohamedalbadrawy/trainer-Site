@@ -71,6 +71,12 @@ export const plans = [
   },
 ];
 
+// نتائج قبل/بعد.
+// 1) حط الصور في public/transformations/ (طولية 3:4، عرض حوالي 800px، وأقل من 150KB للصورة)
+// 2) ضيف before و after لكل عميل بالشكل ده:
+//    { id: 1, name: "محمد", result: "...", before: "/transformations/1-before.jpg", after: "/transformations/1-after.jpg" }
+// أي عميل من غير before/after (أو صورته مش موجودة) بيظهر له مربع فاضي مكانها.
+// خد موافقة العميل على نشر صوره قبل ما ترفعها.
 export const transformations = [
   { id: 1, name: "محمد", result: "-14 كجم في 12 أسبوع" },
   { id: 2, name: "سارة", result: "-9 كجم وشد كامل" },
