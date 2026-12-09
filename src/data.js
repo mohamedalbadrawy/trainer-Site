@@ -30,25 +30,31 @@ export const trainer = {
   },
 };
 
+// باقات الأونلاين: نفس المميزات، والفرق في المدة.
+// price: null بيظهر "اطلب السعر". حط الرقم (بالجنيه) لما تحدد السعر.
+const onlineFeatures = [
+  "جدول تمرين مخصص حسب نقاط الضعف والأجهزة المتوفرة عندك",
+  "جدول تغذية مخصص حسب تفضيلاتك",
+  "متابعة على مدار التمارين",
+  "مراجعة أداء التمارين وتصحيح الأخطاء وتحسين شدة التمرين",
+  "متابعة يومية",
+  "فيديو كول لمراجعة البروتوكول أو الاستشارات",
+  "مكالمات هاتفية",
+];
+
+export const onlinePlans = [
+  { id: "online-1", name: "باقة شهر", price: 600, period: "شهر", features: onlineFeatures },
+  { id: "online-3", name: "باقة 3 شهور", price: null, period: "3 شهور", popular: true, features: onlineFeatures },
+  { id: "online-6", name: "باقة 6 شهور", price: null, period: "6 شهور", features: onlineFeatures },
+];
+
+// باقات تانية (غير الأونلاين)
 export const plans = [
-  {
-    id: "online",
-    name: "أونلاين",
-    price: 600,
-    period: "شهرياً",
-    features: [
-      "برنامج تمرين مخصص",
-      "خطة غذائية",
-      "متابعة أسبوعية بالواتساب",
-      "تعديل الخطة حسب تقدمك",
-    ],
-  },
   {
     id: "premium",
     name: "التحويل الكامل",
     price: 1500,
     period: "12 أسبوع",
-    popular: true,
     features: [
       "كل مميزات الأونلاين",
       "مكالمة فيديو أسبوعية",
