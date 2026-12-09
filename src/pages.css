@@ -777,3 +777,45 @@ button {
   font-size: 0.8rem;
   font-weight: 800;
 }
+
+/* ============ مجموعات الباقات ============ */
+.plans-group {
+  margin: 40px 0 20px;
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.plans-group:first-of-type {
+  margin-top: 0;
+}
+
+/* صف فيه كارتين بس: بنخليهم في النص بدل ما يسيبوا خانة فاضية */
+.grid-fit {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.price .ask {
+  font-size: 1.6rem;
+}
+
+@media (max-width: 900px) {
+  .grid-fit {
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+}
+
+/* ارتفاع ثابت لسطر السعر عشان قوايم المميزات تبقى على نفس الخط في كل الكروت */
+.plan .price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 3.4rem;
+}
+
+.plan .price strong {
+  line-height: 1.2;
+}
