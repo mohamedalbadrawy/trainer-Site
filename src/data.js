@@ -30,8 +30,9 @@ export const trainer = {
   },
 };
 
-// باقات الأونلاين: نفس المميزات، والفرق في المدة.
+// الأونلاين: كارت واحد بنفس المميزات، والعميل بيختار المدة (شهر / 3 شهور / 6 شهور).
 // price: null بيظهر "اطلب السعر". حط الرقم (بالجنيه) لما تحدد السعر.
+// popular: true بيعمل المدة دي هي المختارة تلقائياً وعليها "الأكثر طلباً".
 const onlineFeatures = [
   "جدول تمرين مخصص حسب نقاط الضعف والأجهزة المتوفرة عندك",
   "جدول تغذية مخصص حسب تفضيلاتك",
@@ -42,27 +43,19 @@ const onlineFeatures = [
   "مكالمات هاتفية",
 ];
 
-export const onlinePlans = [
-  { id: "online-1", name: "باقة شهر", price: 600, period: "شهر", features: onlineFeatures },
-  { id: "online-3", name: "باقة 3 شهور", price: null, period: "3 شهور", popular: true, features: onlineFeatures },
-  { id: "online-6", name: "باقة 6 شهور", price: null, period: "6 شهور", features: onlineFeatures },
-];
+export const onlinePlan = {
+  id: "online",
+  name: "تدريب أونلاين",
+  features: onlineFeatures,
+  durations: [
+    { id: "1m", label: "شهر", price: 600 },
+    { id: "3m", label: "3 شهور", price: null, popular: true },
+    { id: "6m", label: "6 شهور", price: null },
+  ],
+};
 
 // باقات تانية (غير الأونلاين)
 export const plans = [
-  {
-    id: "premium",
-    name: "التحويل الكامل",
-    price: 1500,
-    period: "12 أسبوع",
-    features: [
-      "كل مميزات الأونلاين",
-      "مكالمة فيديو أسبوعية",
-      "مراجعة الأداء بالفيديو",
-      "مكتبة تمارين مصورة",
-      "دعم يومي على الواتساب",
-    ],
-  },
   {
     id: "inperson",
     name: "حضوري",
@@ -119,7 +112,7 @@ export const faqs = [
   },
   {
     q: "هتابعني ازاي في الأونلاين؟",
-    a: "متابعة أسبوعية على الواتساب مع مراجعة التقدم وتعديل الخطة، ومكالمة فيديو في باقة التحويل الكامل.",
+    a: "متابعة يومية على الواتساب مع مراجعة التقدم وتعديل الخطة، وفيديو كول ومكالمات هاتفية لمراجعة البروتوكول والاستشارات.",
   },
   {
     q: "امتى هشوف النتيجة؟",
