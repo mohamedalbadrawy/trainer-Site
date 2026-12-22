@@ -683,11 +683,11 @@ export default function Assessment() {
             )}
 
             {isLast ? (
-              <button type="submit" className="btn btn-primary" disabled={status === "sending"}>
+              <button key="submit" type="submit" className="btn btn-primary" disabled={status === "sending"}>
                 {status === "sending" ? "جاري الإرسال..." : "إرسال التقييم"}
               </button>
             ) : (
-              <button type="button" className="btn btn-primary" onClick={next}>
+              <button key="next" type="button" className="btn btn-primary" onClick={next}>
                 التالي
               </button>
             )}
